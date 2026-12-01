@@ -16,7 +16,4 @@ I build AI apps quickly, often at hackathons.
 - **[Rocked Climbers Frog Heist](https://github.com/Electronukem/Rocked-Climbers-Frog-Heist)**:
   tabletop game with 3D-printed climbing frogs, made at the Sundai Game Jam 2026.
 
-## Hackathons
 
-MIT Grand Hack 2024 (3rd place) · IMC Prosperity 2024 · ETH Oxford 2026 ·
-Sundai Hack 2026 · Meta Global AI Hackathon 2026
